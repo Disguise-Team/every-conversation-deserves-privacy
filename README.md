@@ -1,7 +1,7 @@
 # every-conversation-deserves-privacy
 A practical guide to protecting personal conversations and reducing unnecessary exposure with privacy-first communication.
 # Private Chats: Not Every Conversation Needs an Audience
-![Disguise Chat Banner](["C:\Users\PallaviPatil\Downloads\ChatGPT Image Jul 18, 2026, 05_40_07 PM.png"](https://chatgpt.com/backend-api/estuary/content?id=file_00000000bfb8820ba948990100ab94c0&ts=495660&p=fs&cid=1&sig=7f1396a2535f72eebd57d73f480c6dffae3e2c2880f2ad4b6f1bc3d87baa0160&v=0))
+![Uploading image.png…]()
 
 ## Your conversations belong to you.
 
