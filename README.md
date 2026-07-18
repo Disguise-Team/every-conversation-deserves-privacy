@@ -30,7 +30,7 @@ Disguise Chat is designed for people who want greater control over their private
 
 Instead of opening directly as a messaging app, it appears as a fully functional calculator. Only after entering a Secret PIN does the hidden messaging interface become accessible.
 
-This privacy-first approach helps reduce unnecessary exposure during everyday situations while keeping communication simple and intuitive.
+This privacy-first messaging approach helps reduce unnecessary exposure during everyday situations while keeping communication simple and intuitive.
 
 ---
 
