@@ -1,7 +1,8 @@
 # every-conversation-deserves-privacy
 A practical guide to protecting personal conversations and reducing unnecessary exposure with privacy-first communication.
 # Private Chats: Not Every Conversation Needs an Audience
-![Uploading image.png…]()
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/eceed666-b6d9-480c-9fda-58d5323df377" />
 
 ## Your conversations belong to you.
 
